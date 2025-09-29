@@ -1,0 +1,11 @@
+# Main Paramters
+# ----------------
+chat_history_path: 'user/chat_history.md'
+agent_param_files:
+- 'params/agent_params/genesis_seed_agents.yaml'
+reference_dirs: # list of reference directories (For file imports)
+- Null
+
+# Degraded Parameters
+# ---------------- 
+export_path: 'dev/dev.py'

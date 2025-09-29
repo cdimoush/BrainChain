@@ -1,0 +1,26 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.env
+
+# API Keys and credentials
+*api_key*
+*secret*
+*token*
+*credentials*
+
+# Local configuration files
+params/general/local_params.yaml
+params/general_params/local_params.yaml
+config/local_config.yaml
+config/secrets.yaml
+
+# Development files
+dev/chat_history.md
+*.log
+logs/
+temp/
+scratch/
